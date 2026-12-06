@@ -1,19 +1,19 @@
 [0] Config.pm:328> INFO - This is Biber 2.21
-[1] Config.pm:331> INFO - Logfile is 'meineArbeit.blg'
-[328] biber-MSWIN64:342> INFO - === 
-[418] Biber.pm:421> INFO - Reading 'meineArbeit.bcf'
-[779] Biber.pm:1002> INFO - Found 4 citekeys in bib section 0
-[829] Biber.pm:4487> INFO - Processing section 0
-[859] Biber.pm:4678> INFO - Looking for bibtex file 'Literatur.bib' for section 0
-[1000] bibtex.pm:1713> INFO - LaTeX decoding ...
-[1009] bibtex.pm:1519> INFO - Found BibTeX data source 'Literatur.bib'
-[1145] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
-[1145] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
-[1145] Biber.pm:4307> INFO - Sorting list 'anyt/global//global/global/global' of type 'entry' with template 'anyt' and locale 'de-DE'
-[1145] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
-[1151] bbl.pm:676> INFO - Writing 'meineArbeit.bbl' with encoding 'UTF-8'
-[1153] bbl.pm:779> INFO - Output to meineArbeit.bbl
-[1154] Biber.pm:132> WARN - I didn't find a database entry for 'More_Math_into_Latex' (section 0)
-[1154] Biber.pm:132> WARN - I didn't find a database entry for 'arxiv:1507.02515' (section 0)
-[1154] Biber.pm:132> WARN - I didn't find a database entry for 'MR1232192' (section 0)
-[1154] Biber.pm:134> INFO - WARNINGS: 3
+[0] Config.pm:331> INFO - Logfile is 'meineArbeit.blg'
+[186] biber-MSWIN64:342> INFO - === 
+[246] Biber.pm:421> INFO - Reading 'meineArbeit.bcf'
+[412] Biber.pm:1002> INFO - Found 4 citekeys in bib section 0
+[431] Biber.pm:4487> INFO - Processing section 0
+[446] Biber.pm:4678> INFO - Looking for bibtex file 'Literatur.bib' for section 0
+[505] bibtex.pm:1713> INFO - LaTeX decoding ...
+[516] bibtex.pm:1519> INFO - Found BibTeX data source 'Literatur.bib'
+[568] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[568] UCollate.pm:68> INFO - Overriding locale 'de-DE' defaults 'variable = shifted' with 'variable = non-ignorable'
+[568] Biber.pm:4307> INFO - Sorting list 'anyt/global//global/global/global' of type 'entry' with template 'anyt' and locale 'de-DE'
+[568] Biber.pm:4313> INFO - No sort tailoring available for locale 'de-DE'
+[571] bbl.pm:676> INFO - Writing 'meineArbeit.bbl' with encoding 'UTF-8'
+[572] bbl.pm:779> INFO - Output to meineArbeit.bbl
+[573] Biber.pm:132> WARN - I didn't find a database entry for 'More_Math_into_Latex' (section 0)
+[573] Biber.pm:132> WARN - I didn't find a database entry for 'arxiv:1507.02515' (section 0)
+[573] Biber.pm:132> WARN - I didn't find a database entry for 'MR1232192' (section 0)
+[573] Biber.pm:134> INFO - WARNINGS: 3

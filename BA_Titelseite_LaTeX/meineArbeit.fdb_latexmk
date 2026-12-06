@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber meineArbeit"] 1796576766.57549 "meineArbeit.bcf" "meineArbeit.bbl" "meineArbeit" 1796577528.47798 0
-  "Literatur.bib" 1796576753 250 7ad1477a7f45cd5dc2415300a5115c22 ""
+["biber meineArbeit"] 1796581386.33382 "meineArbeit.bcf" "meineArbeit.bbl" "meineArbeit" 1796581389.87297 0
+  "Literatur.bib" 1796581385 2121 7678dc5e799ff52ee9d2c7c68327c4d3 ""
   "meineArbeit.bcf" 1796577527 109058 192668e3ae21d342d30900726cf4b43e "pdflatex"
   (generated)
   "meineArbeit.bbl"
   "meineArbeit.blg"
   (rewritten before read)
-["pdflatex"] 1796577524.15411 "c:/Users/matti/Downloads/BA_Titelseite_LaTeX (2)/BA_Titelseite_LaTeX/meineArbeit.tex" "meineArbeit.pdf" "meineArbeit" 1796577528.48067 0
+["pdflatex"] 1796577524.15411 "c:/Users/matti/Downloads/BA_Titelseite_LaTeX (2)/BA_Titelseite_LaTeX/meineArbeit.tex" "meineArbeit.pdf" "meineArbeit" 1796581389.87333 0
   "0.0. Einleitung.tex" 1796575076 429 ffc6798f4f338386989121d72f89a362 ""
   "0.1. Aufbau von neuronalen Netzwerken.tex" 1796575842 146 51ae385181d7393eec17e51809c12ab0 ""
   "0.2. Problemstellung.tex" 1796577522 350 f1043287183d267d2cc5b6aee2321b35 ""
@@ -137,7 +137,7 @@
   "C:/Users/matti/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "c:/Users/matti/Downloads/BA_Titelseite_LaTeX (2)/BA_Titelseite_LaTeX/meineArbeit.tex" 1796576111 9072 4237cff613d7254022674394d98e68b5 ""
   "meineArbeit.aux" 1796577527 3915 c94bcbf12594b91e30e5ec7d2f2fc697 "pdflatex"
-  "meineArbeit.bbl" 1796576772 2146 137be787ca807a9c536885ef5a693ddd "biber meineArbeit"
+  "meineArbeit.bbl" 1796581389 2146 137be787ca807a9c536885ef5a693ddd "biber meineArbeit"
   "meineArbeit.out" 1796577527 2644 f90fd71789b5ba06fad2b35f68c031de "pdflatex"
   "meineArbeit.run.xml" 1796577527 2358 27af07525dc8809286470e30bf64701c "pdflatex"
   "meineArbeit.tex" 1796576111 9072 4237cff613d7254022674394d98e68b5 ""
