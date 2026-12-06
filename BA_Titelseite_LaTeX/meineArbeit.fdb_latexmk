@@ -1,16 +1,16 @@
 # Fdb version 4
-["biber meineArbeit"] 1796581386.33382 "meineArbeit.bcf" "meineArbeit.bbl" "meineArbeit" 1796581389.87297 0
+["biber meineArbeit"] 1796581386.33382 "meineArbeit.bcf" "meineArbeit.bbl" "meineArbeit" 1796583235.22498 0
   "Literatur.bib" 1796581385 2121 7678dc5e799ff52ee9d2c7c68327c4d3 ""
-  "meineArbeit.bcf" 1796577527 109058 192668e3ae21d342d30900726cf4b43e "pdflatex"
+  "meineArbeit.bcf" 1796583234 109058 192668e3ae21d342d30900726cf4b43e "pdflatex"
   (generated)
   "meineArbeit.bbl"
   "meineArbeit.blg"
   (rewritten before read)
-["pdflatex"] 1796577524.15411 "c:/Users/matti/Downloads/BA_Titelseite_LaTeX (2)/BA_Titelseite_LaTeX/meineArbeit.tex" "meineArbeit.pdf" "meineArbeit" 1796581389.87333 0
+["pdflatex"] 1796583231.09323 "c:/Users/matti/Downloads/BA_Titelseite_LaTeX (2)/BA_Titelseite_LaTeX/meineArbeit.tex" "meineArbeit.pdf" "meineArbeit" 1796583235.2277 0
   "0.0. Einleitung.tex" 1796575076 429 ffc6798f4f338386989121d72f89a362 ""
-  "0.1. Aufbau von neuronalen Netzwerken.tex" 1796575842 146 51ae385181d7393eec17e51809c12ab0 ""
+  "0.1. Aufbau von neuronalen Netzwerken.tex" 1796583229 152 576b7a9d32ac2de27e3a389d9ff76726 ""
   "0.2. Problemstellung.tex" 1796577522 350 f1043287183d267d2cc5b6aee2321b35 ""
-  "0.3. Zielsetzung der Arbeit.tex" 1796577522 219 5698e13db208bc6044adb220792fcd8a ""
+  "0.3. Zielsetzung der Arbeit.tex" 1796582829 221 cd6ee89ac10c5e82c10646f97839c32f ""
   "BA_Titelseite.sty" 1796572058 1630 87e6a5d49fb587f3ed504d15aa580855 ""
   "C:/Users/matti/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1796314022 80909 eab91d9745dd2edfd62a31d53cd5fe15 ""
   "C:/Users/matti/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx1095.pk" 1796314186 28976 9381b05cdcac8eceffd6a4de4869ef27 ""
@@ -136,12 +136,12 @@
   "C:/Users/matti/AppData/Local/Programs/MiKTeX/tex/latex/tools/calc.sty" 1761901070 10374 2ffd4f27c7f90b8a300608069537743c ""
   "C:/Users/matti/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "c:/Users/matti/Downloads/BA_Titelseite_LaTeX (2)/BA_Titelseite_LaTeX/meineArbeit.tex" 1796576111 9072 4237cff613d7254022674394d98e68b5 ""
-  "meineArbeit.aux" 1796577527 3915 c94bcbf12594b91e30e5ec7d2f2fc697 "pdflatex"
+  "meineArbeit.aux" 1796583234 3915 c94bcbf12594b91e30e5ec7d2f2fc697 "pdflatex"
   "meineArbeit.bbl" 1796581389 2146 137be787ca807a9c536885ef5a693ddd "biber meineArbeit"
-  "meineArbeit.out" 1796577527 2644 f90fd71789b5ba06fad2b35f68c031de "pdflatex"
-  "meineArbeit.run.xml" 1796577527 2358 27af07525dc8809286470e30bf64701c "pdflatex"
+  "meineArbeit.out" 1796583234 2644 f90fd71789b5ba06fad2b35f68c031de "pdflatex"
+  "meineArbeit.run.xml" 1796583234 2358 27af07525dc8809286470e30bf64701c "pdflatex"
   "meineArbeit.tex" 1796576111 9072 4237cff613d7254022674394d98e68b5 ""
-  "meineArbeit.toc" 1796577527 1881 72f7f06fe7632615381af2a329c17197 "pdflatex"
+  "meineArbeit.toc" 1796583234 1881 72f7f06fe7632615381af2a329c17197 "pdflatex"
   (generated)
   "meineArbeit.aux"
   "meineArbeit.bcf"
